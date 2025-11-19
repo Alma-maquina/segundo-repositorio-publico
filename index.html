@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>DataTable con edición en Modal</title>
+  <!-- Bootstrap 4 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <!-- DataTables -->
+  <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/dataTables.bootstrap4.min.css">
+</head>
+<body class="p-4">
+
+  <div class="container">
+    <h2 class="mb-4">Lista de Empleados Rama 2 Version 3</h2>
+    <table id="tablaEmpleados" class="table table-striped table-bordered">
+      <thead>
+        <tr>
+          <th>Nombre</th>
+          <th>Cargo</th>
+          <th>Edad</th>
+          <th>Salario</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+    </table>
+  </div>
+
+  <!-- Modal Bootstrap -->
+  <div class="modal fade" id="modalEditar" tabindex="-1" role="dialog">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <form id="formEditar">
+          <div class="modal-header">
+            <h5 class="modal-title">Editar Empleado</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+              <input type="" id="editIndex" style="display: none;">
+              <div class="form-group">
+                <label>Nombre</label>
+                <input type="text" id="editNombre" class="form-control" required>
+              </div>
+              <div class="form-group">
+                <label>Cargo</label>
+                <input type="text" id="editCargo" class="form-control" required>
+              </div>
+              <div class="form-group">
+                <label>Edad</label>
+                <input type="number" id="editEdad" class="form-control" required>
+              </div>
+              <div class="form-group">
+                <label>Salario</label>
+                <input type="number" id="editSalario" class="form-control" required>
+              </div>
+          </div>
+          <div class="modal-footer">
+            <button type="submit" class="btn btn-primary">Guardar cambios</button>
+            <button type="button" class="btn btn-secondary" data-dismiss="modal">Cancelar</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+  <!-- Bootstrap -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- DataTables -->
+  <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+  <script src="https://cdn.datatables.net/1.13.6/js/dataTables.bootstrap4.min.js"></script>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
